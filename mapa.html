@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Mapa das fontes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- BARRA SUPERIOR -->
+<div class="top-bar"></div>
+
+<!-- HEADER -->
+<header class="top">
+    <img src="logo.png" class="logo">
+
+    <div class="icons">
+        <span onclick="goBack()">←</span>
+    </div>
+</header>
+
+<!-- CONTEÚDO -->
+<section class="mapa-page">
+
+    <!-- TOPO -->
+    <div class="mapa-topo">
+        <h1>Mapa das fontes Monchique</h1>
+
+        <p class="descricao">
+            Esta é a mais recente inovação da Água Monchique, que permite consumir água de forma sustentável 
+            através do enchimento da tua garrafa reutilizável, sem necessidade de comprar uma nova.
+            <br><br>
+            Ao contrário de fontes comuns, aqui encontras exclusivamente Água Monchique — uma água mineral natural 
+            cuidadosamente selecionada, com pH alcalino de 9.5, garantindo qualidade e bem-estar.
+            <br><br>
+            O enchimento das garrafas nas fontes Monchique tem um custo simbólico de 0,80€, incentivando um consumo mais consciente e sustentável.
+        </p>
+
+        <div class="linha"></div>
+    </div>
+
+
+    <!-- PARTE DE BAIXO -->
+    <div class="mapa-baixo">
+
+        <!-- ESQUERDA -->
+        <div class="mapa-left">
+            <img src="portugal.png" class="mapa">
+        </div>
+
+        <!-- DIREITA -->
+        <div class="mapa-right">
+
+            <div class="info-box">
+                <h2 id="titulo">Lisboa</h2>
+                <p id="descricao">8 fontes disponíveis</p>
+                <img id="mapa-distrito" src="lisboa.png" class="mapa-distrito">
+            </div>
+
+            <div class="botoes-mapa">
+                <button onclick="mostrarDistrito('lisboa')">Lisboa</button>
+                <button onclick="mostrarDistrito('coimbra')">Coimbra</button>
+                <button onclick="mostrarDistrito('porto')">Porto</button>
+                <button onclick="mostrarDistrito('braga')">Braga</button>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- BARRA INFERIOR -->
+<div class="bottom-bar">
+    MANTENHA-SE ALCALINO
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
